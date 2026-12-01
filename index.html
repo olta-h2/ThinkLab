@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8f4">
+  <title>Overview | ThinkLab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">t.</span><span>think<span class="brand-light">lab</span></span></a>
+      <p class="workspace-label">WORKSPACE</p>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="index.html"><span class="nav-icon">⌂</span>Overview</a>
+        <a class="nav-link " href="courses.html"><span class="nav-icon">▦</span>My courses</a>
+        <a class="nav-link " href="community.html"><span class="nav-icon">◌</span>Community</a>
+        <a class="nav-link " href="calendar.html"><span class="nav-icon">▦</span>Calendar</a>
+        <a class="nav-link " href="notes.html"><span class="nav-icon">▤</span>My notes</a>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <p class="workspace-label">YOUR LIBRARY</p>
+      <div class="library-list">
+        <a class="library-item" href="courses.html#mathematics"><i class="dot green"></i>Mathematics</a>
+        <a class="library-item" href="courses.html#biology"><i class="dot blue"></i>Biology</a>
+        <a class="library-item" href="courses.html#chemistry"><i class="dot ochre"></i>Chemistry</a>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><span class="sparkle">✳</span><strong>A little progress<br>every day.</strong><p>Keep your learning journey moving.</p></div>
+        <a class="nav-link" href="login.html"><span class="nav-icon">↪</span>Sign in</a>
+        <div class="user-mini"><span class="avatar">S</span><span><strong>Student account</strong><small>Welcome to ThinkLab</small></span></div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workspace</span><b>/</b><strong>Overview</strong></div>
+        <div class="top-actions"><span class="top-note">A calm space to learn</span><a class="top-avatar" href="login.html" aria-label="Sign in">S</a></div>
+      </header>
+      <section class="page active">
+        
+<div class="welcome-row">
+  <div><p class="eyebrow" id="today-label">YOUR LEARNING SPACE</p><h1>A good day to <em>learn something.</em></h1><p class="muted intro">Your space to focus, explore, and grow — one step at a time.</p></div>
+  <div class="streak"><span>✳</span><div><strong>Small steps matter</strong><small>Make today count.</small></div></div>
+</div>
+<section class="hero-panel" aria-label="Featured learning slider">
+  <div class="hero-copy"><span class="hero-kicker" id="slide-kicker">YOUR LEARNING SPACE</span><h2 id="slide-title">Curiosity looks<br>good on you.</h2><p id="slide-text">Pick up where you left off or discover something new today.</p><div class="hero-controls"><button class="button button-light" id="slide-prev" aria-label="Previous slide">←</button><button class="button button-light" id="slide-next" aria-label="Next slide">→</button><span id="slide-count">01 / 03</span></div></div>
+  <div class="hero-art" id="hero-art"><div class="art-sun"></div><div class="art-book book-one"></div><div class="art-book book-two"></div><div class="art-plant">✳</div><div class="art-caption">STAY CURIOUS</div></div>
+</section>
+<div class="section-heading"><div><p class="eyebrow">YOUR WORKSPACE</p><h2>Pick up where you left off</h2></div><a class="text-button" href="courses.html">All courses <span>→</span></a></div>
+<div class="course-grid">
+  <article class="course-card"><div class="course-card-top"><span class="course-icon green-bg">∑</span><span class="tag">Science</span></div><h3>Mathematics</h3><p>Numbers, patterns &amp; problem solving</p><div class="progress-meta"><span>18 of 26 lessons</span><b>68%</b></div><div class="progress-track"><div class="progress-fill" style="width:68%"></div></div><div class="course-footer"><span>Continue learning</span><a href="courses.html">Linear equations ↗</a></div></article>
+  <article class="course-card"><div class="course-card-top"><span class="course-icon blue-bg">❋</span><span class="tag">Science</span></div><h3>Biology</h3><p>Life, ecosystems &amp; the human body</p><div class="progress-meta"><span>11 of 24 lessons</span><b>42%</b></div><div class="progress-track"><div class="progress-fill" style="width:42%"></div></div><div class="course-footer"><span>Continue learning</span><a href="courses.html">Cell structure ↗</a></div></article>
+  <article class="course-card"><div class="course-card-top"><span class="course-icon ochre-bg">⚗</span><span class="tag">Science</span></div><h3>Chemistry</h3><p>Elements, reactions &amp; matter</p><div class="progress-meta"><span>9 of 25 lessons</span><b>35%</b></div><div class="progress-track"><div class="progress-fill" style="width:35%"></div></div><div class="course-footer"><span>Continue learning</span><a href="courses.html">Chemical bonds ↗</a></div></article>
+</div>
+<div class="dashboard-lower">
+  <section class="panel"><div class="panel-heading"><div><p class="eyebrow">DON'T MISS A THING</p><h3>Upcoming deadlines</h3></div><a class="subtle-link" href="calendar.html">View calendar →</a></div>
+    <div class="deadline-item"><div class="date-tile"><b>05</b><small>Dec</small></div><div class="deadline-info"><strong>Practice: Linear equations</strong><small>Mathematics · Assignment</small></div><span class="tag">Soon</span></div>
+    <div class="deadline-item"><div class="date-tile"><b>08</b><small>Dec</small></div><div class="deadline-info"><strong>Cell structure worksheet</strong><small>Biology · Homework</small></div><span class="tag">Soon</span></div>
+    <div class="deadline-item"><div class="date-tile"><b>12</b><small>Dec</small></div><div class="deadline-info"><strong>Java fundamentals project</strong><small>Computer Science · Project</small></div><span class="tag">Upcoming</span></div>
+  </section>
+  <section class="panel community-panel"><div class="panel-heading"><div><p class="eyebrow">LEARN TOGETHER</p><h3>Community corner</h3></div><span class="online-pill"><i></i> Study together</span></div><div class="community-feature"><div class="community-avatars"><span class="avatar av1">M</span><span class="avatar av2">A</span><span class="avatar av3">J</span><span class="avatar av4">+</span></div><strong>Good ideas grow together.</strong><p>Ask questions, share resources, and meet people learning the same things.</p><a class="button button-outline" href="community.html">Visit community →</a></div></section>
+</div>
+      </section>
+      <footer class="footer"><span>thinklab <b>·</b> a space to grow</span><span>Made for curious minds <span class="footer-star">✳</span></span></footer>
+    </main>
+  </div>
+</body>
+</html>
