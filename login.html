@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8f4">
+  <title>Login | ThinkLab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="login">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">t.</span><span>think<span class="brand-light">lab</span></span></a>
+      <p class="workspace-label">WORKSPACE</p>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link " href="index.html"><span class="nav-icon">⌂</span>Overview</a>
+        <a class="nav-link " href="courses.html"><span class="nav-icon">▦</span>My courses</a>
+        <a class="nav-link " href="community.html"><span class="nav-icon">◌</span>Community</a>
+        <a class="nav-link " href="calendar.html"><span class="nav-icon">▦</span>Calendar</a>
+        <a class="nav-link " href="notes.html"><span class="nav-icon">▤</span>My notes</a>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <p class="workspace-label">YOUR LIBRARY</p>
+      <div class="library-list">
+        <a class="library-item" href="courses.html#mathematics"><i class="dot green"></i>Mathematics</a>
+        <a class="library-item" href="courses.html#biology"><i class="dot blue"></i>Biology</a>
+        <a class="library-item" href="courses.html#chemistry"><i class="dot ochre"></i>Chemistry</a>
+      </div>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><span class="sparkle">✳</span><strong>A little progress<br>every day.</strong><p>Keep your learning journey moving.</p></div>
+        <a class="nav-link" href="login.html"><span class="nav-icon">↪</span>Sign in</a>
+        <div class="user-mini"><span class="avatar">S</span><span><strong>Student account</strong><small>Welcome to ThinkLab</small></span></div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workspace</span><b>/</b><strong>Login</strong></div>
+        <div class="top-actions"><span class="top-note">A calm space to learn</span><a class="top-avatar" href="login.html" aria-label="Sign in">S</a></div>
+      </header>
+      <section class="page active">
+        
+<div class="auth-wrap"><div class="auth-intro"><p class="eyebrow">WELCOME BACK</p><h1>Your learning space<br><em>is waiting.</em></h1><p class="muted">Sign in to continue learning, keep your notes close, and stay on top of your goals.</p><div class="auth-decoration"><span>✳</span><span>∑</span><span>⌘</span></div></div>
+<section class="panel auth-card"><p class="eyebrow">STUDENT ACCOUNT</p><h2>Log in</h2><p class="muted">Good to have you back.</p><form id="login-form">
+<div class="form-field"><label for="login-email">Email address</label><input id="login-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email"></div>
+<div class="form-field"><label for="login-password">Password</label><div class="password-wrap"><input id="login-password" name="password" type="password" placeholder="Enter your password" required autocomplete="current-password"><button type="button" class="show-password" data-toggle-password="login-password">Show</button></div></div>
+<label class="check-row"><input type="checkbox" name="remember"> Remember me</label>
+<button class="button button-primary form-submit" type="submit">Log in <span>→</span></button><p class="auth-switch">New to ThinkLab? <a href="register.html">Create an account</a></p>
+</form><p class="form-message" id="login-message" role="status"></p></section></div>
+      </section>
+      <footer class="footer"><span>thinklab <b>·</b> a space to grow</span><span>Made for curious minds <span class="footer-star">✳</span></span></footer>
+    </main>
+  </div>
+</body>
+</html>
